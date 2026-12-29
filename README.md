@@ -1,8 +1,5 @@
 # ⛰️ DAĞHAN-KUT: Ergenekon'dan Hira'ya Epistemik Dönüş
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Banner](assets/banner.png)
 
 > *"Dağın sustuğu yerde gök konuşmaya başlar."*
